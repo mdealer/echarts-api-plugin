@@ -22,10 +22,10 @@
     </st:attribute>
 
   </st:documentation>
-
+  <p>Trend Chart should be here</p>
   <j:set var="generatedId" value="${h.generateId()}" />
   <j:set var="chartId" value="history-chart-${generatedId}" />
-  <j:if test="${it.isTrendVisible()}">
+  <j:if test="${true}">
 
     <div class="test-trend-caption">
       ${title}
